@@ -36,7 +36,7 @@ env:
   # Seeding alerts. These stay switched off until the DISCORD_SEED_WEBHOOK_URL
   # secret exists.
   DISCORD_SEED_WEBHOOK_URL: ${{ secrets.DISCORD_SEED_WEBHOOK_URL }}
-  SEED_ROLE_ID: "1574463353081045043"   # Discord role to ping (digits only)
+  SEED_ROLE_ID: ""   # empty = no role ping (Tylor 2026-12-13)
   SEED_MIN: "1"
   SEED_MAX: "20"
   SEED_START_PLAYERS: "3"      # players needed before the role is pinged
